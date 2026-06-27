@@ -1,0 +1,6 @@
+*.c text eol=lf
+*.h text eol=lf
+*.sh text eol=lf
+*.csv text eol=lf
+Makefile text eol=lf
+*.pdf binary

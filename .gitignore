@@ -1,0 +1,11 @@
+mlp_omp
+mlp_omp.exe
+*.o
+*.obj
+*.log
+
+mnist_train.csv
+mnist_test.csv
+
+.vscode/
+.idea/
